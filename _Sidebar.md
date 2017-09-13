@@ -1,3 +1,4 @@
+# Functions
 * [LoadServerData](https://github.com/TomGrobbe/FiveM-Server-Info-jQuery-PHP-API/wiki/Functions#void-loadserverdatastring-serveraddress)
 * [GetServerIcon](https://github.com/TomGrobbe/FiveM-Server-Info-jQuery-PHP-API/wiki/Functions#string-getservericon)
 * [GetServerHostname](https://github.com/TomGrobbe/FiveM-Server-Info-jQuery-PHP-API/wiki/Functions#string-getserverhostname)
